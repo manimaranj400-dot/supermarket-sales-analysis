@@ -1,0 +1,114 @@
+{
+  "meta": {
+    "feature_names": [
+      "Unit price",
+      "IsMember",
+      "IsFemale",
+      "IsBranchB",
+      "IsBranchC",
+      "IsEwallet",
+      "IsCash",
+      "IsWeekend",
+      "IsQ4",
+      "Hour",
+      "PL_Food and beverages",
+      "PL_Fashion accessories",
+      "PL_Electronic accessories",
+      "PL_Sports and travel",
+      "PL_Home and lifestyle"
+    ],
+    "product_lines": [
+      "Food and beverages",
+      "Fashion accessories",
+      "Electronic accessories",
+      "Sports and travel",
+      "Home and lifestyle",
+      "Health and beauty"
+    ],
+    "cities": [
+      "Yangon",
+      "Mandalay",
+      "Naypyitaw"
+    ],
+    "branch_map": {
+      "Yangon": "A",
+      "Mandalay": "B",
+      "Naypyitaw": "C"
+    },
+    "payments": [
+      "Ewallet",
+      "Cash",
+      "Credit card"
+    ]
+  },
+  "scaler_mean": [
+    54.057725,
+    0.513333,
+    0.500833,
+    0.315,
+    0.340833,
+    0.381667,
+    0.335833,
+    0.261667,
+    0.246667,
+    15.228333,
+    0.190833,
+    0.169167,
+    0.16,
+    0.166667,
+    0.15
+  ],
+  "scaler_std": [
+    23.429986,
+    0.499822,
+    0.499999,
+    0.464516,
+    0.473989,
+    0.485795,
+    0.472281,
+    0.439542,
+    0.431071,
+    3.00464,
+    0.392958,
+    0.374899,
+    0.366606,
+    0.372678,
+    0.357071
+  ],
+  "ridge_weights": [
+    148.167548,
+    10.812378,
+    3.194214,
+    -12.87938,
+    -9.363812,
+    -10.875619,
+    -5.351465,
+    -1.000751,
+    6.363571,
+    -9.425522,
+    -0.586385,
+    5.339639,
+    -3.515315,
+    10.063714,
+    1.9496
+  ],
+  "ridge_intercept": 340.140867,
+  "logistic_weights": [
+    1.200703,
+    0.064953,
+    -0.066091,
+    -0.109753,
+    -0.041143,
+    -0.075548,
+    -0.016357,
+    0.000423,
+    0.083527,
+    -0.014353,
+    -0.003466,
+    0.044692,
+    -0.021321,
+    0.085911,
+    0.03622
+  ],
+  "logistic_intercept": -0.874759
+}

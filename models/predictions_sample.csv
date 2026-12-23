@@ -1,0 +1,301 @@
+Invoice ID,City,Customer type,Product line,Unit price,Quantity,Total,IsHighValue,Pred_Total_Ridge,Pred_Total_GBDT,Pred_HighVal_Prob
+218-68-1901,Mandalay,Member,Health and beauty,25.89,8,217.476,0,123.12,186.87,0.073
+593-31-4594,Naypyitaw,Normal,Sports and travel,91.7,4,385.14,0,593.78,572.1,0.809
+436-96-9742,Yangon,Member,Sports and travel,20.17,7,148.2495,0,155.2,166.49,0.077
+826-48-8496,Naypyitaw,Normal,Health and beauty,27.35,10,287.175,0,144.22,196.56,0.092
+500-83-1060,Yangon,Normal,Food and beverages,69.37,6,437.031,1,418.37,459.11,0.453
+246-18-9691,Naypyitaw,Normal,Home and lifestyle,35.29,7,259.3815,0,209.3,211.15,0.147
+481-68-2391,Naypyitaw,Normal,Home and lifestyle,52.83,7,388.3005,0,313.57,291.14,0.277
+178-48-3661,Mandalay,Normal,Health and beauty,12.51,6,78.813,0,46.4,133.32,0.04
+493-18-6582,Mandalay,Member,Health and beauty,63.61,9,601.1145,1,401.8,362.28,0.393
+520-50-8397,Mandalay,Member,Electronic accessories,72.06,2,151.326,0,419.7,448.24,0.474
+735-17-2625,Mandalay,Normal,Home and lifestyle,23.96,10,251.58,0,138.14,133.32,0.067
+510-80-1601,Naypyitaw,Member,Fashion accessories,30.02,2,63.042,0,202.3,225.7,0.115
+354-20-5385,Naypyitaw,Member,Fashion accessories,35.94,6,226.422,0,230.85,218.28,0.152
+188-80-8483,Yangon,Member,Electronic accessories,22.55,6,142.065,0,141.29,139.75,0.078
+224-57-2683,Mandalay,Member,Electronic accessories,86.22,4,362.124,0,543.86,565.34,0.63
+301-43-2252,Naypyitaw,Normal,Home and lifestyle,85.18,1,89.439,0,496.13,545.6,0.652
+348-83-9537,Mandalay,Member,Food and beverages,66.61,4,279.762,0,414.18,448.24,0.394
+293-85-3436,Mandalay,Member,Food and beverages,16.65,6,104.895,0,86.91,129.37,0.046
+916-15-1991,Naypyitaw,Member,Sports and travel,70.61,9,667.2645,1,459.09,491.36,0.567
+126-65-1189,Naypyitaw,Normal,Food and beverages,88.41,3,278.4915,0,528.86,553.02,0.698
+124-85-6477,Mandalay,Normal,Fashion accessories,15.28,4,64.176,0,85.76,137.22,0.044
+955-37-2995,Yangon,Normal,Fashion accessories,75.29,5,395.2725,0,516.29,473.89,0.609
+918-88-4613,Mandalay,Member,Health and beauty,47.76,1,50.148,0,298.55,292.82,0.199
+248-86-3525,Naypyitaw,Normal,Home and lifestyle,39.07,2,82.047,0,245.75,211.15,0.175
+469-42-5040,Yangon,Normal,Sports and travel,21.6,8,181.44,0,192.66,166.73,0.1
+161-71-5477,Yangon,Normal,Sports and travel,48.06,4,201.852,0,321.94,297.55,0.288
+869-41-5877,Yangon,Normal,Food and beverages,14.88,3,46.872,0,67.62,125.65,0.042
+284-21-2267,Mandalay,Normal,Electronic accessories,32.34,7,237.699,0,180.28,198.24,0.087
+692-32-3103,Naypyitaw,Member,Fashion accessories,58.14,8,488.376,1,389.56,367.97,0.434
+530-99-9947,Yangon,Normal,Health and beauty,18.19,3,57.2985,0,134.28,147.66,0.068
+603-19-1878,Yangon,Member,Health and beauty,41.33,7,303.7755,0,262.68,208.63,0.2
+408-88-8075,Naypyitaw,Member,Health and beauty,54.89,4,230.538,0,362.26,378.66,0.365
+720-72-2653,Mandalay,Normal,Food and beverages,52.29,9,494.1405,1,293.69,282.18,0.235
+594-23-5840,Naypyitaw,Member,Food and beverages,33.25,1,34.9125,0,218.21,221.79,0.138
+462-80-2524,Naypyitaw,Normal,Electronic accessories,56.59,3,178.2585,0,325.81,364.55,0.303
+275-20-5358,Naypyitaw,Member,Sports and travel,28.45,10,298.725,0,180.56,215.4,0.117
+693-23-2817,Yangon,Member,Fashion accessories,71.02,4,298.284,0,488.56,481.08,0.576
+356-51-3686,Mandalay,Normal,Fashion accessories,16.24,8,136.416,0,81.56,137.22,0.046
+231-56-6715,Yangon,Normal,Home and lifestyle,58.88,2,123.648,0,386.72,354.85,0.43
+894-32-8987,Mandalay,Normal,Electronic accessories,21.61,10,226.905,0,92.26,114.77,0.053
+694-77-5125,Naypyitaw,Member,Health and beauty,26.57,10,278.985,0,173.87,210.67,0.103
+184-91-9791,Yangon,Normal,Fashion accessories,64.2,9,606.69,1,392.11,347.87,0.382
+604-11-7946,Yangon,Normal,Health and beauty,75.86,3,238.959,0,470.31,459.11,0.541
+529-85-3531,Yangon,Normal,Health and beauty,74.0,7,543.9,1,458.98,451.94,0.548
+216-54-8043,Naypyitaw,Member,Home and lifestyle,75.16,5,394.59,0,492.77,479.21,0.641
+787-62-7939,Yangon,Member,Fashion accessories,95.89,5,503.4225,1,640.89,583.58,0.805
+962-90-4485,Naypyitaw,Normal,Electronic accessories,28.61,8,240.324,0,153.22,211.15,0.093
+298-50-8960,Mandalay,Member,Food and beverages,38.83,3,122.3145,0,254.08,208.88,0.156
+351-76-9812,Mandalay,Member,Electronic accessories,24.23,7,178.0905,0,120.93,125.41,0.077
+608-89-9924,Mandalay,Member,Home and lifestyle,26.35,4,110.67,0,180.24,212.34,0.1
+548-33-7221,Mandalay,Normal,Food and beverages,46.09,9,435.5505,1,245.64,263.63,0.191
+332-36-8773,Yangon,Member,Electronic accessories,31.78,4,133.476,0,226.28,226.68,0.153
+675-62-7824,Mandalay,Normal,Home and lifestyle,20.75,2,43.575,0,122.04,133.32,0.058
+503-34-9035,Mandalay,Member,Health and beauty,18.03,6,113.589,0,98.94,129.37,0.058
+819-97-9624,Mandalay,Member,Food and beverages,39.3,5,206.325,0,236.31,208.88,0.153
+773-91-8208,Naypyitaw,Member,Health and beauty,20.29,10,213.045,0,127.16,149.45,0.059
+638-56-2188,Yangon,Member,Sports and travel,42.17,10,442.785,1,283.94,300.77,0.226
+798-69-2290,Mandalay,Normal,Sports and travel,45.57,10,478.485,1,286.07,297.8,0.195
+514-15-7232,Mandalay,Normal,Electronic accessories,46.78,8,392.952,0,276.95,285.64,0.194
+738-65-1655,Naypyitaw,Normal,Health and beauty,81.02,6,510.426,1,478.56,465.1,0.608
+909-33-6861,Yangon,Member,Health and beauty,78.3,6,493.29,1,510.63,469.75,0.571
+172-80-7248,Mandalay,Member,Fashion accessories,68.0,8,571.2,1,410.91,444.72,0.404
+469-56-9664,Naypyitaw,Normal,Home and lifestyle,87.37,9,825.6465,1,538.33,560.19,0.655
+762-81-7371,Naypyitaw,Member,Home and lifestyle,85.7,7,629.895,1,546.87,567.13,0.75
+775-34-7528,Naypyitaw,Member,Home and lifestyle,95.23,5,499.9575,1,616.26,578.25,0.81
+515-18-2781,Mandalay,Normal,Fashion accessories,81.51,9,770.2695,1,478.52,441.5,0.604
+490-88-5694,Naypyitaw,Member,Electronic accessories,45.71,10,479.955,1,273.58,305.74,0.216
+370-90-4241,Naypyitaw,Member,Food and beverages,63.91,7,469.7385,1,438.55,378.66,0.487
+841-34-1844,Naypyitaw,Member,Home and lifestyle,25.66,10,269.43,0,162.41,152.91,0.11
+639-25-8703,Yangon,Normal,Home and lifestyle,16.31,5,85.6275,0,103.97,147.66,0.065
+759-61-6834,Naypyitaw,Member,Home and lifestyle,20.33,8,170.772,0,134.05,156.87,0.083
+532-98-3165,Yangon,Member,Electronic accessories,76.19,10,799.995,1,510.94,477.17,0.569
+334-96-1339,Mandalay,Normal,Sports and travel,90.51,4,380.142,0,576.07,570.31,0.742
+246-94-9540,Mandalay,Member,Electronic accessories,88.81,6,559.503,1,544.2,550.75,0.659
+396-97-5937,Naypyitaw,Normal,Sports and travel,82.9,7,609.315,1,520.7,568.64,0.653
+518-57-9151,Naypyitaw,Member,Home and lifestyle,47.71,3,150.2865,0,299.75,298.32,0.219
+646-13-7455,Mandalay,Normal,Electronic accessories,91.24,4,383.208,0,540.1,554.7,0.689
+556-46-3960,Mandalay,Member,Fashion accessories,94.47,2,198.387,0,589.99,561.82,0.727
+486-26-4471,Mandalay,Member,Health and beauty,80.05,6,504.315,1,523.49,462.83,0.576
+747-66-4104,Yangon,Member,Health and beauty,83.06,4,348.852,0,587.29,583.14,0.709
+379-99-6062,Mandalay,Normal,Home and lifestyle,85.55,8,718.62,1,493.75,532.69,0.59
+568-21-2313,Yangon,Member,Sports and travel,76.38,7,561.393,1,534.27,492.79,0.631
+973-93-4522,Naypyitaw,Member,Sports and travel,26.63,2,55.923,0,173.83,222.82,0.119
+180-57-7652,Naypyitaw,Member,Health and beauty,68.05,7,500.1675,1,421.99,457.2,0.459
+560-91-6946,Naypyitaw,Member,Home and lifestyle,31.68,5,166.32,0,201.4,214.37,0.125
+822-80-5326,Naypyitaw,Normal,Health and beauty,63.08,4,264.936,0,368.93,346.01,0.366
+147-23-9529,Mandalay,Normal,Electronic accessories,98.65,6,621.495,1,576.49,554.7,0.759
+587-94-2645,Yangon,Normal,Home and lifestyle,71.35,8,599.34,1,466.62,466.53,0.511
+250-82-8243,Mandalay,Member,Food and beverages,20.84,3,65.646,0,122.82,143.96,0.058
+135-56-1462,Yangon,Normal,Electronic accessories,51.04,2,107.184,0,310.47,296.52,0.263
+507-74-4192,Yangon,Member,Sports and travel,27.51,8,231.084,0,208.68,224.25,0.12
+806-75-2706,Naypyitaw,Normal,Home and lifestyle,28.68,9,271.026,0,149.89,196.56,0.105
+305-99-5444,Naypyitaw,Member,Electronic accessories,73.67,5,386.7675,0,472.0,475.75,0.55
+681-14-3279,Yangon,Member,Electronic accessories,98.35,8,826.14,1,613.68,565.09,0.814
+856-57-3131,Mandalay,Normal,Fashion accessories,72.38,9,683.991,1,430.76,437.54,0.509
+288-73-7945,Mandalay,Member,Food and beverages,59.72,9,564.354,1,354.39,354.86,0.313
+249-64-1289,Mandalay,Normal,Sports and travel,45.6,10,478.8,1,301.95,297.8,0.199
+748-72-4971,Mandalay,Member,Home and lifestyle,15.35,3,48.3525,0,85.64,129.37,0.048
+445-63-7631,Mandalay,Normal,Home and lifestyle,80.76,4,339.192,0,498.4,452.19,0.572
+864-53-2886,Mandalay,Member,Electronic accessories,36.68,3,115.542,0,207.84,201.46,0.105
+370-56-7606,Yangon,Member,Fashion accessories,79.93,8,671.412,1,543.03,469.95,0.685
+171-59-5650,Naypyitaw,Member,Electronic accessories,94.43,2,198.303,0,588.07,578.25,0.746
+151-96-7436,Mandalay,Normal,Sports and travel,52.09,10,546.945,1,343.87,301.26,0.326
+170-80-4394,Naypyitaw,Normal,Electronic accessories,69.24,10,727.02,1,424.63,465.1,0.461
+612-15-1742,Naypyitaw,Member,Electronic accessories,64.32,8,540.288,1,398.4,375.2,0.421
+949-70-3273,Yangon,Normal,Electronic accessories,24.68,9,233.226,0,168.06,151.12,0.09
+657-59-4029,Naypyitaw,Member,Health and beauty,17.72,6,111.636,0,111.77,149.45,0.052
+714-64-2478,Yangon,Normal,Sports and travel,98.0,7,720.3,1,636.4,580.69,0.846
+366-30-8653,Mandalay,Member,Health and beauty,36.29,8,304.836,0,225.04,208.88,0.136
+802-48-1660,Naypyitaw,Member,Home and lifestyle,28.91,7,212.4885,0,196.86,221.79,0.125
+962-54-1890,Yangon,Normal,Home and lifestyle,47.6,10,499.8,1,279.1,289.1,0.231
+134-45-2312,Naypyitaw,Normal,Sports and travel,39.18,6,246.834,0,243.33,219.34,0.172
+923-38-2506,Yangon,Normal,Sports and travel,20.09,1,21.0945,0,151.63,152.15,0.102
+311-18-2653,Yangon,Normal,Sports and travel,38.74,3,122.031,0,271.18,224.23,0.188
+636-38-3864,Naypyitaw,Member,Fashion accessories,36.64,4,153.888,0,211.04,203.69,0.152
+696-54-6693,Naypyitaw,Normal,Food and beverages,14.85,10,155.925,0,81.26,142.27,0.047
+360-88-4209,Mandalay,Member,Electronic accessories,93.24,5,489.51,1,555.13,557.92,0.706
+595-57-5720,Mandalay,Normal,Fashion accessories,60.86,4,255.612,0,371.5,348.12,0.3
+157-38-7363,Mandalay,Member,Home and lifestyle,36.95,4,155.19,0,218.2,201.46,0.137
+410-88-9740,Naypyitaw,Member,Fashion accessories,77.42,6,487.746,1,511.49,468.52,0.674
+760-60-1124,Mandalay,Normal,Home and lifestyle,32.81,5,172.2525,0,191.92,198.24,0.116
+778-37-1349,Mandalay,Member,Fashion accessories,67.26,6,423.738,1,411.64,444.72,0.396
+488-53-1470,Yangon,Member,Food and beverages,31.68,4,133.056,0,215.18,215.8,0.108
+105-60-2911,Naypyitaw,Member,Fashion accessories,41.25,4,173.25,0,271.56,218.28,0.192
+928-18-2667,Yangon,Normal,Electronic accessories,90.1,8,756.84,1,553.91,561.61,0.699
+580-43-6546,Mandalay,Normal,Sports and travel,91.88,8,771.792,1,577.29,562.89,0.7
+497-92-9342,Yangon,Member,Home and lifestyle,29.27,8,245.868,0,207.56,223.22,0.133
+155-99-2736,Naypyitaw,Normal,Health and beauty,13.23,8,111.132,0,90.7,149.69,0.05
+711-77-5831,Naypyitaw,Member,Fashion accessories,86.96,8,730.464,1,560.19,567.57,0.736
+252-45-1510,Mandalay,Member,Sports and travel,21.73,5,114.0825,0,179.9,163.04,0.092
+502-42-5929,Mandalay,Member,Sports and travel,40.69,4,170.898,0,294.34,224.49,0.206
+969-90-9470,Yangon,Normal,Food and beverages,35.84,2,75.264,0,197.89,190.57,0.113
+105-83-7456,Mandalay,Normal,Electronic accessories,49.01,9,463.1445,1,274.26,282.18,0.2
+159-93-7313,Naypyitaw,Normal,Food and beverages,18.09,4,75.978,0,83.74,138.81,0.053
+133-55-8415,Yangon,Member,Food and beverages,62.59,2,131.439,0,431.14,380.08,0.484
+258-40-3662,Mandalay,Normal,Sports and travel,53.12,6,334.656,0,311.75,283.21,0.284
+850-77-6084,Mandalay,Normal,Food and beverages,45.81,8,384.804,0,270.43,282.18,0.167
+105-52-8640,Yangon,Normal,Fashion accessories,18.78,8,157.752,0,111.16,129.55,0.057
+236-44-1844,Mandalay,Normal,Food and beverages,12.56,3,39.564,0,50.32,125.89,0.031
+531-55-5827,Naypyitaw,Member,Home and lifestyle,28.62,6,180.306,0,199.43,225.26,0.126
+409-37-9603,Naypyitaw,Member,Fashion accessories,56.51,3,178.0065,0,345.36,357.09,0.303
+679-82-6971,Yangon,Normal,Electronic accessories,37.19,2,78.099,0,238.57,212.58,0.152
+175-59-9261,Yangon,Member,Electronic accessories,25.18,4,105.756,0,181.05,161.76,0.116
+660-42-8772,Yangon,Normal,Food and beverages,78.18,1,82.089,0,498.37,462.57,0.581
+582-26-5237,Mandalay,Normal,Electronic accessories,89.65,10,941.325,1,498.24,532.69,0.633
+546-61-2148,Naypyitaw,Normal,Food and beverages,27.19,6,171.297,0,159.3,207.19,0.086
+722-34-2137,Mandalay,Member,Food and beverages,60.98,8,512.232,1,391.13,362.28,0.332
+375-17-6215,Mandalay,Member,Home and lifestyle,56.29,6,354.627,0,346.03,354.86,0.272
+649-39-7301,Mandalay,Member,Health and beauty,72.94,7,536.109,1,451.39,462.83,0.507
+461-21-2165,Mandalay,Member,Sports and travel,31.18,5,163.695,0,192.99,217.07,0.117
+388-44-3048,Yangon,Normal,Sports and travel,75.99,6,478.737,1,523.66,482.14,0.637
+817-89-9561,Naypyitaw,Normal,Electronic accessories,57.14,9,539.973,1,345.09,364.55,0.284
+617-68-4944,Mandalay,Member,Electronic accessories,70.03,2,147.063,0,420.38,462.83,0.419
+871-40-3724,Naypyitaw,Member,Fashion accessories,16.04,7,117.894,0,136.92,160.78,0.062
+788-71-8774,Naypyitaw,Normal,Health and beauty,23.93,4,100.506,0,125.3,138.81,0.071
+721-22-3903,Mandalay,Member,Electronic accessories,87.95,10,923.475,1,548.06,565.34,0.684
+773-30-9747,Yangon,Normal,Food and beverages,15.15,1,15.9075,0,72.47,125.65,0.043
+568-48-3161,Naypyitaw,Normal,Electronic accessories,98.56,7,724.416,1,616.43,567.61,0.771
+367-79-6629,Yangon,Normal,Health and beauty,81.33,4,341.586,0,494.0,451.94,0.63
+134-86-9364,Mandalay,Normal,Electronic accessories,38.79,8,325.836,0,192.41,190.81,0.102
+568-81-1352,Yangon,Member,Home and lifestyle,61.03,5,320.4075,0,394.21,369.2,0.407
+899-77-1474,Mandalay,Member,Electronic accessories,79.61,3,250.7715,0,477.71,462.83,0.575
+328-95-3872,Yangon,Member,Electronic accessories,81.48,7,598.878,1,523.54,477.17,0.655
+293-95-8794,Naypyitaw,Normal,Electronic accessories,57.14,5,299.985,0,331.07,360.59,0.32
+967-19-9779,Yangon,Member,Food and beverages,65.48,9,618.786,1,453.59,376.62,0.445
+667-15-8368,Naypyitaw,Normal,Electronic accessories,68.05,9,643.0725,1,379.03,457.68,0.402
+232-78-7855,Mandalay,Member,Food and beverages,85.61,7,629.2335,1,548.1,565.34,0.634
+584-59-6113,Naypyitaw,Normal,Fashion accessories,66.98,5,351.645,0,405.62,461.58,0.401
+445-31-1322,Mandalay,Normal,Food and beverages,60.93,6,383.859,0,371.39,340.51,0.342
+322-21-2646,Mandalay,Member,Fashion accessories,75.55,5,396.6375,0,508.41,466.73,0.548
+311-33-1058,Yangon,Member,Home and lifestyle,87.7,10,920.85,1,587.16,575.72,0.742
+801-99-6939,Yangon,Member,Health and beauty,12.59,9,118.9755,0,91.2,158.3,0.055
+264-66-6196,Yangon,Normal,Home and lifestyle,46.62,5,244.755,0,292.51,296.52,0.245
+817-51-6211,Yangon,Member,Food and beverages,13.53,4,56.826,0,80.72,136.29,0.044
+664-91-3981,Mandalay,Normal,Electronic accessories,21.4,10,224.7,0,76.17,111.31,0.044
+636-20-2702,Naypyitaw,Member,Electronic accessories,75.29,4,316.218,0,470.74,471.78,0.542
+556-92-4360,Naypyitaw,Normal,Electronic accessories,36.64,5,192.36,0,185.75,192.6,0.138
+732-72-1942,Mandalay,Member,Home and lifestyle,90.97,7,668.6295,1,546.41,543.33,0.712
+132-52-2314,Mandalay,Normal,Home and lifestyle,20.02,7,147.147,0,98.06,125.89,0.056
+258-19-5846,Naypyitaw,Normal,Food and beverages,86.75,5,455.4375,1,551.0,571.07,0.694
+212-34-1310,Yangon,Member,Health and beauty,22.0,6,138.6,0,151.46,150.88,0.069
+308-28-7116,Yangon,Normal,Home and lifestyle,78.85,4,331.17,0,482.25,444.52,0.565
+772-90-2698,Yangon,Normal,Health and beauty,54.75,4,229.95,0,341.6,365.98,0.309
+199-26-6298,Mandalay,Normal,Home and lifestyle,92.33,10,969.465,1,541.3,540.11,0.724
+349-17-9905,Naypyitaw,Normal,Health and beauty,29.35,7,215.7225,0,147.02,203.73,0.09
+892-32-9099,Mandalay,Member,Electronic accessories,81.59,3,257.0085,0,501.11,451.71,0.609
+487-54-9946,Mandalay,Member,Home and lifestyle,69.88,5,366.87,0,421.53,444.28,0.503
+497-67-7626,Yangon,Member,Electronic accessories,72.61,6,457.443,1,489.66,480.63,0.566
+816-95-6412,Yangon,Normal,Electronic accessories,80.35,9,759.3075,1,505.23,466.53,0.619
+872-78-8758,Naypyitaw,Member,Food and beverages,42.71,6,269.073,0,275.94,301.78,0.191
+412-30-8524,Mandalay,Normal,Home and lifestyle,24.17,5,126.8925,0,122.81,133.32,0.075
+801-61-5873,Mandalay,Member,Home and lifestyle,27.97,6,176.211,0,170.83,201.46,0.093
+424-56-2745,Yangon,Member,Food and beverages,52.05,10,546.525,1,318.78,285.15,0.277
+297-88-7444,Mandalay,Normal,Food and beverages,82.56,5,433.44,1,485.68,550.74,0.608
+590-36-3641,Mandalay,Normal,Home and lifestyle,16.12,7,118.482,0,83.35,133.32,0.046
+765-48-3604,Yangon,Normal,Home and lifestyle,30.81,4,129.402,0,207.0,212.58,0.131
+251-84-7771,Yangon,Normal,Electronic accessories,45.5,8,382.2,0,297.39,296.52,0.217
+487-80-7235,Naypyitaw,Member,Sports and travel,30.91,2,64.911,0,208.15,222.82,0.129
+412-46-4532,Mandalay,Member,Electronic accessories,22.23,9,210.0735,0,106.07,136.54,0.059
+513-64-8821,Mandalay,Member,Food and beverages,16.22,8,136.248,0,80.27,136.54,0.041
+644-91-6797,Mandalay,Normal,Sports and travel,89.82,6,565.866,1,587.8,573.77,0.743
+663-73-3087,Yangon,Member,Health and beauty,20.39,1,21.4095,0,119.2,136.29,0.07
+880-27-8879,Naypyitaw,Normal,Electronic accessories,44.0,6,277.2,0,242.68,291.14,0.172
+793-76-7506,Yangon,Normal,Health and beauty,63.76,10,669.48,1,420.59,369.44,0.432
+292-70-2779,Mandalay,Member,Sports and travel,48.94,2,102.774,0,338.88,304.48,0.291
+816-67-6826,Naypyitaw,Member,Electronic accessories,81.14,8,681.576,1,507.62,471.78,0.648
+260-40-3847,Naypyitaw,Normal,Food and beverages,30.34,8,254.856,0,159.83,196.56,0.091
+864-87-5248,Mandalay,Normal,Fashion accessories,45.75,2,96.075,0,279.8,274.96,0.207
+823-66-5828,Mandalay,Normal,Sports and travel,17.7,2,37.17,0,133.64,152.39,0.068
+793-77-7598,Naypyitaw,Normal,Sports and travel,49.07,4,206.094,0,289.32,288.7,0.251
+672-18-4354,Mandalay,Member,Fashion accessories,76.7,10,805.35,1,483.82,448.19,0.564
+511-51-2979,Mandalay,Normal,Home and lifestyle,91.24,9,862.218,1,555.15,554.7,0.722
+536-44-9887,Yangon,Normal,Electronic accessories,85.17,9,804.8565,1,518.79,550.49,0.649
+501-26-2388,Yangon,Member,Sports and travel,70.13,7,515.4555,1,490.75,492.79,0.552
+639-14-6517,Yangon,Normal,Fashion accessories,42.94,9,405.783,1,296.78,303.89,0.251
+328-59-8573,Naypyitaw,Normal,Health and beauty,23.78,5,124.845,0,132.38,146.23,0.068
+897-98-1439,Naypyitaw,Normal,Sports and travel,32.12,5,168.63,0,182.13,204.76,0.123
+572-46-3147,Mandalay,Normal,Sports and travel,24.12,10,253.26,0,157.27,144.97,0.08
+678-92-6295,Mandalay,Normal,Food and beverages,23.87,10,250.635,0,87.22,111.31,0.058
+691-64-5562,Yangon,Member,Food and beverages,83.09,4,348.978,0,539.85,565.09,0.655
+643-65-3323,Yangon,Member,Home and lifestyle,15.68,3,49.392,0,133.06,158.3,0.064
+177-91-8429,Naypyitaw,Member,Home and lifestyle,56.39,6,355.257,0,350.01,360.61,0.325
+775-25-4764,Mandalay,Member,Health and beauty,14.73,10,154.665,0,73.01,143.96,0.049
+912-48-6094,Mandalay,Member,Food and beverages,56.54,9,534.303,1,342.88,343.73,0.288
+690-12-5670,Yangon,Member,Sports and travel,63.4,4,266.28,0,432.96,373.69,0.512
+688-36-3641,Naypyitaw,Member,Food and beverages,29.69,6,187.047,0,170.29,214.37,0.09
+805-86-8699,Yangon,Member,Fashion accessories,31.66,10,332.43,0,250.33,230.59,0.158
+482-53-6990,Naypyitaw,Normal,Health and beauty,61.76,5,324.24,0,374.48,364.55,0.344
+875-95-8371,Naypyitaw,Normal,Health and beauty,26.52,8,222.768,0,156.84,211.15,0.079
+570-66-8341,Mandalay,Member,Health and beauty,33.87,7,248.9445,0,200.44,208.88,0.106
+267-64-7786,Naypyitaw,Member,Food and beverages,38.16,8,320.544,0,251.54,221.79,0.171
+996-97-1699,Mandalay,Normal,Home and lifestyle,53.55,10,562.275,1,310.53,267.59,0.272
+973-50-7229,Yangon,Normal,Home and lifestyle,45.62,1,47.901,0,305.98,296.52,0.217
+353-46-8260,Naypyitaw,Member,Sports and travel,28.4,9,268.38,0,209.88,237.41,0.12
+511-52-2056,Yangon,Member,Food and beverages,50.98,6,321.174,0,350.09,307.16,0.302
+744-70-3770,Mandalay,Normal,Food and beverages,17.03,3,53.6445,0,97.72,133.32,0.051
+316-94-3841,Naypyitaw,Member,Electronic accessories,45.06,2,94.626,0,293.46,305.74,0.196
+720-59-4070,Mandalay,Normal,Home and lifestyle,63.23,9,597.5235,1,370.68,351.64,0.377
+941-49-1345,Naypyitaw,Normal,Sports and travel,38.54,1,40.467,0,261.67,226.77,0.191
+821-46-5011,Naypyitaw,Member,Home and lifestyle,48.93,6,308.259,0,339.26,305.74,0.261
+155-11-5117,Mandalay,Member,Sports and travel,50.62,2,106.302,0,337.88,301.02,0.27
+304-87-3267,Naypyitaw,Normal,Fashion accessories,83.1,5,436.275,1,501.29,564.09,0.602
+130-22-1865,Naypyitaw,Normal,Fashion accessories,52.71,7,387.4185,0,335.85,299.0,0.269
+988-12-7929,Yangon,Member,Food and beverages,14.98,2,31.458,0,86.63,136.29,0.054
+983-71-2310,Naypyitaw,Normal,Health and beauty,52.69,7,387.2715,0,298.73,287.67,0.222
+866-54-4469,Yangon,Member,Food and beverages,57.91,8,486.444,1,363.76,362.03,0.367
+943-46-4102,Mandalay,Member,Home and lifestyle,43.74,8,367.416,0,269.18,292.82,0.18
+789-98-7471,Mandalay,Normal,Fashion accessories,91.63,1,96.2115,0,550.4,551.18,0.669
+288-59-9051,Mandalay,Member,Food and beverages,64.01,10,672.105,1,381.0,347.69,0.354
+429-77-4122,Mandalay,Member,Fashion accessories,56.39,10,592.095,1,363.37,366.19,0.301
+273-17-6329,Naypyitaw,Member,Home and lifestyle,89.64,10,941.22,1,582.12,578.25,0.759
+723-93-9573,Yangon,Normal,Health and beauty,81.58,3,256.977,0,532.98,466.53,0.619
+887-10-5019,Mandalay,Normal,Sports and travel,18.51,4,77.742,0,130.64,148.93,0.058
+648-36-2156,Yangon,Normal,Sports and travel,86.65,1,90.9825,0,580.43,580.69,0.731
+618-98-7853,Naypyitaw,Normal,Electronic accessories,70.23,5,368.7075,0,386.54,443.09,0.427
+362-23-1020,Yangon,Member,Health and beauty,88.51,7,650.5485,1,576.48,565.09,0.718
+605-29-2475,Mandalay,Normal,Sports and travel,81.24,10,853.02,1,526.11,467.8,0.611
+488-10-7396,Naypyitaw,Member,Health and beauty,78.39,5,411.5475,1,504.3,475.75,0.619
+508-63-2557,Yangon,Member,Food and beverages,66.85,6,421.155,1,448.64,477.17,0.454
+313-88-2228,Mandalay,Normal,Electronic accessories,31.91,4,134.022,0,155.06,190.81,0.085
+113-39-1347,Yangon,Normal,Food and beverages,37.3,10,391.65,0,230.61,212.58,0.154
+470-83-2670,Yangon,Normal,Electronic accessories,32.51,7,238.9485,0,188.23,212.58,0.118
+262-65-4784,Naypyitaw,Member,Sports and travel,31.24,5,164.01,0,230.0,237.41,0.154
+402-29-4214,Naypyitaw,Member,Sports and travel,45.53,3,143.4195,0,299.74,306.77,0.238
+533-81-8401,Yangon,Member,Fashion accessories,29.0,5,152.25,0,229.4,230.59,0.157
+651-32-5663,Naypyitaw,Member,Food and beverages,32.57,6,205.191,0,213.91,221.79,0.134
+720-71-2178,Yangon,Member,Electronic accessories,68.01,6,428.463,1,455.1,477.17,0.498
+490-11-2998,Yangon,Normal,Electronic accessories,64.79,7,476.2065,1,384.44,358.56,0.385
+426-18-4335,Yangon,Normal,Health and beauty,76.81,4,322.602,0,463.89,444.52,0.513
+431-69-5510,Naypyitaw,Normal,Food and beverages,55.07,10,578.235,1,346.19,368.02,0.342
+676-22-2200,Naypyitaw,Member,Fashion accessories,66.32,2,139.272,0,447.54,479.65,0.46
+376-62-4646,Yangon,Normal,Electronic accessories,84.94,8,713.496,1,508.73,561.61,0.636
+347-62-9004,Naypyitaw,Normal,Health and beauty,75.55,4,317.31,0,466.04,465.1,0.513
+180-64-8652,Naypyitaw,Member,Fashion accessories,21.24,10,223.02,0,145.81,160.78,0.086
+719-52-8359,Mandalay,Normal,Food and beverages,63.12,2,132.552,0,357.51,344.22,0.294
+279-90-7999,Mandalay,Normal,Electronic accessories,51.29,10,538.545,1,276.24,267.59,0.193
+131-38-5785,Mandalay,Member,Sports and travel,25.6,5,134.4,0,195.89,159.57,0.094
+322-49-9446,Mandalay,Normal,Electronic accessories,98.61,5,517.7025,1,578.62,554.7,0.732
+338-64-9177,Mandalay,Member,Home and lifestyle,89.38,5,469.245,1,578.72,568.8,0.763
+629-67-2982,Mandalay,Member,Electronic accessories,37.59,3,118.4085,0,217.16,194.29,0.123
+909-12-3735,Naypyitaw,Normal,Food and beverages,47.46,4,199.332,0,280.17,295.1,0.224
+385-68-1627,Yangon,Normal,Health and beauty,11.79,10,123.795,0,47.18,140.23,0.041
+653-20-3267,Naypyitaw,Member,Home and lifestyle,82.9,6,522.27,1,522.28,570.83,0.629
+826-22-6168,Mandalay,Normal,Home and lifestyle,71.13,10,746.865,1,423.78,452.19,0.476
+268-52-6092,Naypyitaw,Member,Fashion accessories,81.5,10,855.75,1,530.02,479.65,0.676
+124-39-6427,Mandalay,Member,Food and beverages,22.54,9,213.003,0,124.16,129.37,0.062
+327-23-7476,Yangon,Member,Sports and travel,32.11,7,236.0085,0,253.34,238.84,0.169
+677-35-9939,Yangon,Member,Food and beverages,74.55,7,547.9425,1,499.5,477.17,0.587
+203-11-2000,Yangon,Member,Home and lifestyle,27.44,5,144.06,0,199.06,226.68,0.143
+568-34-6875,Mandalay,Normal,Electronic accessories,29.7,5,155.925,0,152.26,198.24,0.075
+320-58-7878,Yangon,Member,Fashion accessories,27.4,9,258.93,0,228.51,227.12,0.115
+358-36-9291,Naypyitaw,Member,Fashion accessories,21.04,6,132.552,0,170.75,164.24,0.093
+935-34-6622,Mandalay,Normal,Electronic accessories,37.98,6,239.274,0,221.3,201.7,0.133
+615-97-7929,Yangon,Member,Sports and travel,58.73,7,431.6655,1,436.26,392.24,0.418
+106-55-5892,Mandalay,Normal,Electronic accessories,27.2,7,199.92,0,132.84,198.24,0.077
+662-76-3001,Yangon,Member,Electronic accessories,92.9,2,195.09,0,600.81,579.68,0.778
+221-81-7818,Yangon,Normal,Home and lifestyle,65.23,6,410.949,1,406.7,351.39,0.462
+234-95-5915,Yangon,Member,Food and beverages,77.81,6,490.203,1,516.98,477.17,0.625
+348-99-4350,Yangon,Member,Home and lifestyle,56.39,9,532.8855,1,378.82,362.03,0.352
+169-15-7841,Naypyitaw,Member,Home and lifestyle,54.4,4,228.48,0,332.64,367.77,0.28

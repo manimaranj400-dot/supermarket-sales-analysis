@@ -1,0 +1,1367 @@
+{
+  "train_size": 1200,
+  "test_size": 300,
+  "num_features": 15,
+  "high_value_rate_pct": 33.9,
+  "regression": [
+    {
+      "model": "Baseline (Mean)",
+      "rmse": 221.83,
+      "mae": 185.81,
+      "r2": -0.0011
+    },
+    {
+      "model": "Ridge Regression",
+      "rmse": 158.42,
+      "mae": 122.12,
+      "r2": 0.4894
+    },
+    {
+      "model": "Boosted Stumps (GBDT)",
+      "rmse": 159.2,
+      "mae": 122.93,
+      "r2": 0.4844
+    }
+  ],
+  "classification": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.7567,
+      "precision": 0.6517,
+      "recall": 0.58,
+      "f1": 0.6138,
+      "confusion_matrix": {
+        "tp": 58,
+        "tn": 169,
+        "fp": 31,
+        "fn": 42
+      }
+    },
+    {
+      "model": "Gaussian Naive Bayes",
+      "accuracy": 0.77,
+      "precision": 0.6476,
+      "recall": 0.68,
+      "f1": 0.6634,
+      "confusion_matrix": {
+        "tp": 68,
+        "tn": 163,
+        "fp": 37,
+        "fn": 32
+      }
+    },
+    {
+      "model": "KNN (k=11)",
+      "accuracy": 0.73,
+      "precision": 0.6338,
+      "recall": 0.45,
+      "f1": 0.5263,
+      "confusion_matrix": {
+        "tp": 45,
+        "tn": 174,
+        "fp": 26,
+        "fn": 55
+      }
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "Unit price",
+      "weight": 148.17,
+      "abs_weight": 148.17
+    },
+    {
+      "feature": "IsBranchB",
+      "weight": -12.88,
+      "abs_weight": 12.88
+    },
+    {
+      "feature": "IsEwallet",
+      "weight": -10.88,
+      "abs_weight": 10.88
+    },
+    {
+      "feature": "IsMember",
+      "weight": 10.81,
+      "abs_weight": 10.81
+    },
+    {
+      "feature": "PL_Sports and travel",
+      "weight": 10.06,
+      "abs_weight": 10.06
+    },
+    {
+      "feature": "Hour",
+      "weight": -9.43,
+      "abs_weight": 9.43
+    },
+    {
+      "feature": "IsBranchC",
+      "weight": -9.36,
+      "abs_weight": 9.36
+    },
+    {
+      "feature": "IsQ4",
+      "weight": 6.36,
+      "abs_weight": 6.36
+    },
+    {
+      "feature": "IsCash",
+      "weight": -5.35,
+      "abs_weight": 5.35
+    },
+    {
+      "feature": "PL_Fashion accessories",
+      "weight": 5.34,
+      "abs_weight": 5.34
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 3,
+      "count": 412,
+      "avg_total": 642.73,
+      "avg_unit_price": 75.36,
+      "avg_qty": 8.19,
+      "avg_rating": 7.26,
+      "member_pct": 54.6,
+      "top_product": "Food and beverages",
+      "name": "Premium Bulk Buyers"
+    },
+    {
+      "cluster_id": 0,
+      "count": 402,
+      "avg_total": 275.43,
+      "avg_unit_price": 32.96,
+      "avg_qty": 8.09,
+      "avg_rating": 6.94,
+      "member_pct": 51.2,
+      "top_product": "Food and beverages",
+      "name": "High-Price Light Baskets"
+    },
+    {
+      "cluster_id": 1,
+      "count": 335,
+      "avg_total": 271.9,
+      "avg_unit_price": 72.0,
+      "avg_qty": 3.66,
+      "avg_rating": 6.76,
+      "member_pct": 44.5,
+      "top_product": "Electronic accessories",
+      "name": "Volume Value Shoppers"
+    },
+    {
+      "cluster_id": 2,
+      "count": 351,
+      "avg_total": 117.9,
+      "avg_unit_price": 34.45,
+      "avg_qty": 3.37,
+      "avg_rating": 7.63,
+      "member_pct": 54.4,
+      "top_product": "Food and beverages",
+      "name": "Everyday Quick Stops"
+    }
+  ],
+  "scatter_points": [
+    {
+      "actual": 217.5,
+      "predicted": 123.1,
+      "member": 1
+    },
+    {
+      "actual": 385.1,
+      "predicted": 593.8,
+      "member": 0
+    },
+    {
+      "actual": 148.2,
+      "predicted": 155.2,
+      "member": 1
+    },
+    {
+      "actual": 287.2,
+      "predicted": 144.2,
+      "member": 0
+    },
+    {
+      "actual": 437.0,
+      "predicted": 418.4,
+      "member": 0
+    },
+    {
+      "actual": 259.4,
+      "predicted": 209.3,
+      "member": 0
+    },
+    {
+      "actual": 388.3,
+      "predicted": 313.6,
+      "member": 0
+    },
+    {
+      "actual": 78.8,
+      "predicted": 46.4,
+      "member": 0
+    },
+    {
+      "actual": 601.1,
+      "predicted": 401.8,
+      "member": 1
+    },
+    {
+      "actual": 151.3,
+      "predicted": 419.7,
+      "member": 1
+    },
+    {
+      "actual": 251.6,
+      "predicted": 138.1,
+      "member": 0
+    },
+    {
+      "actual": 63.0,
+      "predicted": 202.3,
+      "member": 1
+    },
+    {
+      "actual": 226.4,
+      "predicted": 230.8,
+      "member": 1
+    },
+    {
+      "actual": 142.1,
+      "predicted": 141.3,
+      "member": 1
+    },
+    {
+      "actual": 362.1,
+      "predicted": 543.9,
+      "member": 1
+    },
+    {
+      "actual": 89.4,
+      "predicted": 496.1,
+      "member": 0
+    },
+    {
+      "actual": 279.8,
+      "predicted": 414.2,
+      "member": 1
+    },
+    {
+      "actual": 104.9,
+      "predicted": 86.9,
+      "member": 1
+    },
+    {
+      "actual": 667.3,
+      "predicted": 459.1,
+      "member": 1
+    },
+    {
+      "actual": 278.5,
+      "predicted": 528.9,
+      "member": 0
+    },
+    {
+      "actual": 64.2,
+      "predicted": 85.8,
+      "member": 0
+    },
+    {
+      "actual": 395.3,
+      "predicted": 516.3,
+      "member": 0
+    },
+    {
+      "actual": 50.1,
+      "predicted": 298.5,
+      "member": 1
+    },
+    {
+      "actual": 82.0,
+      "predicted": 245.7,
+      "member": 0
+    },
+    {
+      "actual": 181.4,
+      "predicted": 192.7,
+      "member": 0
+    },
+    {
+      "actual": 201.9,
+      "predicted": 321.9,
+      "member": 0
+    },
+    {
+      "actual": 46.9,
+      "predicted": 67.6,
+      "member": 0
+    },
+    {
+      "actual": 237.7,
+      "predicted": 180.3,
+      "member": 0
+    },
+    {
+      "actual": 488.4,
+      "predicted": 389.6,
+      "member": 1
+    },
+    {
+      "actual": 57.3,
+      "predicted": 134.3,
+      "member": 0
+    },
+    {
+      "actual": 303.8,
+      "predicted": 262.7,
+      "member": 1
+    },
+    {
+      "actual": 230.5,
+      "predicted": 362.3,
+      "member": 1
+    },
+    {
+      "actual": 494.1,
+      "predicted": 293.7,
+      "member": 0
+    },
+    {
+      "actual": 34.9,
+      "predicted": 218.2,
+      "member": 1
+    },
+    {
+      "actual": 178.3,
+      "predicted": 325.8,
+      "member": 0
+    },
+    {
+      "actual": 298.7,
+      "predicted": 180.6,
+      "member": 1
+    },
+    {
+      "actual": 298.3,
+      "predicted": 488.6,
+      "member": 1
+    },
+    {
+      "actual": 136.4,
+      "predicted": 81.6,
+      "member": 0
+    },
+    {
+      "actual": 123.6,
+      "predicted": 386.7,
+      "member": 0
+    },
+    {
+      "actual": 226.9,
+      "predicted": 92.3,
+      "member": 0
+    },
+    {
+      "actual": 279.0,
+      "predicted": 173.9,
+      "member": 1
+    },
+    {
+      "actual": 606.7,
+      "predicted": 392.1,
+      "member": 0
+    },
+    {
+      "actual": 239.0,
+      "predicted": 470.3,
+      "member": 0
+    },
+    {
+      "actual": 543.9,
+      "predicted": 459.0,
+      "member": 0
+    },
+    {
+      "actual": 394.6,
+      "predicted": 492.8,
+      "member": 1
+    },
+    {
+      "actual": 503.4,
+      "predicted": 640.9,
+      "member": 1
+    },
+    {
+      "actual": 240.3,
+      "predicted": 153.2,
+      "member": 0
+    },
+    {
+      "actual": 122.3,
+      "predicted": 254.1,
+      "member": 1
+    },
+    {
+      "actual": 178.1,
+      "predicted": 120.9,
+      "member": 1
+    },
+    {
+      "actual": 110.7,
+      "predicted": 180.2,
+      "member": 1
+    },
+    {
+      "actual": 435.6,
+      "predicted": 245.6,
+      "member": 0
+    },
+    {
+      "actual": 133.5,
+      "predicted": 226.3,
+      "member": 1
+    },
+    {
+      "actual": 43.6,
+      "predicted": 122.0,
+      "member": 0
+    },
+    {
+      "actual": 113.6,
+      "predicted": 98.9,
+      "member": 1
+    },
+    {
+      "actual": 206.3,
+      "predicted": 236.3,
+      "member": 1
+    },
+    {
+      "actual": 213.0,
+      "predicted": 127.2,
+      "member": 1
+    },
+    {
+      "actual": 442.8,
+      "predicted": 283.9,
+      "member": 1
+    },
+    {
+      "actual": 478.5,
+      "predicted": 286.1,
+      "member": 0
+    },
+    {
+      "actual": 393.0,
+      "predicted": 277.0,
+      "member": 0
+    },
+    {
+      "actual": 510.4,
+      "predicted": 478.6,
+      "member": 0
+    },
+    {
+      "actual": 493.3,
+      "predicted": 510.6,
+      "member": 1
+    },
+    {
+      "actual": 571.2,
+      "predicted": 410.9,
+      "member": 1
+    },
+    {
+      "actual": 825.6,
+      "predicted": 538.3,
+      "member": 0
+    },
+    {
+      "actual": 629.9,
+      "predicted": 546.9,
+      "member": 1
+    },
+    {
+      "actual": 500.0,
+      "predicted": 616.3,
+      "member": 1
+    },
+    {
+      "actual": 770.3,
+      "predicted": 478.5,
+      "member": 0
+    },
+    {
+      "actual": 480.0,
+      "predicted": 273.6,
+      "member": 1
+    },
+    {
+      "actual": 469.7,
+      "predicted": 438.6,
+      "member": 1
+    },
+    {
+      "actual": 269.4,
+      "predicted": 162.4,
+      "member": 1
+    },
+    {
+      "actual": 85.6,
+      "predicted": 104.0,
+      "member": 0
+    },
+    {
+      "actual": 170.8,
+      "predicted": 134.0,
+      "member": 1
+    },
+    {
+      "actual": 800.0,
+      "predicted": 510.9,
+      "member": 1
+    },
+    {
+      "actual": 380.1,
+      "predicted": 576.1,
+      "member": 0
+    },
+    {
+      "actual": 559.5,
+      "predicted": 544.2,
+      "member": 1
+    },
+    {
+      "actual": 609.3,
+      "predicted": 520.7,
+      "member": 0
+    },
+    {
+      "actual": 150.3,
+      "predicted": 299.7,
+      "member": 1
+    },
+    {
+      "actual": 383.2,
+      "predicted": 540.1,
+      "member": 0
+    },
+    {
+      "actual": 198.4,
+      "predicted": 590.0,
+      "member": 1
+    },
+    {
+      "actual": 504.3,
+      "predicted": 523.5,
+      "member": 1
+    },
+    {
+      "actual": 348.9,
+      "predicted": 587.3,
+      "member": 1
+    },
+    {
+      "actual": 718.6,
+      "predicted": 493.8,
+      "member": 0
+    },
+    {
+      "actual": 561.4,
+      "predicted": 534.3,
+      "member": 1
+    },
+    {
+      "actual": 55.9,
+      "predicted": 173.8,
+      "member": 1
+    },
+    {
+      "actual": 500.2,
+      "predicted": 422.0,
+      "member": 1
+    },
+    {
+      "actual": 166.3,
+      "predicted": 201.4,
+      "member": 1
+    },
+    {
+      "actual": 264.9,
+      "predicted": 368.9,
+      "member": 0
+    },
+    {
+      "actual": 621.5,
+      "predicted": 576.5,
+      "member": 0
+    },
+    {
+      "actual": 599.3,
+      "predicted": 466.6,
+      "member": 0
+    },
+    {
+      "actual": 65.6,
+      "predicted": 122.8,
+      "member": 1
+    },
+    {
+      "actual": 107.2,
+      "predicted": 310.5,
+      "member": 0
+    },
+    {
+      "actual": 231.1,
+      "predicted": 208.7,
+      "member": 1
+    },
+    {
+      "actual": 271.0,
+      "predicted": 149.9,
+      "member": 0
+    },
+    {
+      "actual": 386.8,
+      "predicted": 472.0,
+      "member": 1
+    },
+    {
+      "actual": 826.1,
+      "predicted": 613.7,
+      "member": 1
+    },
+    {
+      "actual": 684.0,
+      "predicted": 430.8,
+      "member": 0
+    },
+    {
+      "actual": 564.4,
+      "predicted": 354.4,
+      "member": 1
+    },
+    {
+      "actual": 478.8,
+      "predicted": 301.9,
+      "member": 0
+    },
+    {
+      "actual": 48.4,
+      "predicted": 85.6,
+      "member": 1
+    },
+    {
+      "actual": 339.2,
+      "predicted": 498.4,
+      "member": 0
+    },
+    {
+      "actual": 115.5,
+      "predicted": 207.8,
+      "member": 1
+    },
+    {
+      "actual": 671.4,
+      "predicted": 543.0,
+      "member": 1
+    },
+    {
+      "actual": 198.3,
+      "predicted": 588.1,
+      "member": 1
+    },
+    {
+      "actual": 546.9,
+      "predicted": 343.9,
+      "member": 0
+    },
+    {
+      "actual": 727.0,
+      "predicted": 424.6,
+      "member": 0
+    },
+    {
+      "actual": 540.3,
+      "predicted": 398.4,
+      "member": 1
+    },
+    {
+      "actual": 233.2,
+      "predicted": 168.1,
+      "member": 0
+    },
+    {
+      "actual": 111.6,
+      "predicted": 111.8,
+      "member": 1
+    },
+    {
+      "actual": 720.3,
+      "predicted": 636.4,
+      "member": 0
+    },
+    {
+      "actual": 304.8,
+      "predicted": 225.0,
+      "member": 1
+    },
+    {
+      "actual": 212.5,
+      "predicted": 196.9,
+      "member": 1
+    },
+    {
+      "actual": 499.8,
+      "predicted": 279.1,
+      "member": 0
+    },
+    {
+      "actual": 246.8,
+      "predicted": 243.3,
+      "member": 0
+    },
+    {
+      "actual": 21.1,
+      "predicted": 151.6,
+      "member": 0
+    },
+    {
+      "actual": 122.0,
+      "predicted": 271.2,
+      "member": 0
+    },
+    {
+      "actual": 153.9,
+      "predicted": 211.0,
+      "member": 1
+    },
+    {
+      "actual": 155.9,
+      "predicted": 81.3,
+      "member": 0
+    },
+    {
+      "actual": 489.5,
+      "predicted": 555.1,
+      "member": 1
+    },
+    {
+      "actual": 255.6,
+      "predicted": 371.5,
+      "member": 0
+    },
+    {
+      "actual": 155.2,
+      "predicted": 218.2,
+      "member": 1
+    },
+    {
+      "actual": 487.7,
+      "predicted": 511.5,
+      "member": 1
+    },
+    {
+      "actual": 172.3,
+      "predicted": 191.9,
+      "member": 0
+    },
+    {
+      "actual": 423.7,
+      "predicted": 411.6,
+      "member": 1
+    },
+    {
+      "actual": 133.1,
+      "predicted": 215.2,
+      "member": 1
+    },
+    {
+      "actual": 173.2,
+      "predicted": 271.6,
+      "member": 1
+    },
+    {
+      "actual": 756.8,
+      "predicted": 553.9,
+      "member": 0
+    },
+    {
+      "actual": 771.8,
+      "predicted": 577.3,
+      "member": 0
+    },
+    {
+      "actual": 245.9,
+      "predicted": 207.6,
+      "member": 1
+    },
+    {
+      "actual": 111.1,
+      "predicted": 90.7,
+      "member": 0
+    },
+    {
+      "actual": 730.5,
+      "predicted": 560.2,
+      "member": 1
+    },
+    {
+      "actual": 114.1,
+      "predicted": 179.9,
+      "member": 1
+    },
+    {
+      "actual": 170.9,
+      "predicted": 294.3,
+      "member": 1
+    },
+    {
+      "actual": 75.3,
+      "predicted": 197.9,
+      "member": 0
+    },
+    {
+      "actual": 463.1,
+      "predicted": 274.3,
+      "member": 0
+    },
+    {
+      "actual": 76.0,
+      "predicted": 83.7,
+      "member": 0
+    },
+    {
+      "actual": 131.4,
+      "predicted": 431.1,
+      "member": 1
+    },
+    {
+      "actual": 334.7,
+      "predicted": 311.7,
+      "member": 0
+    },
+    {
+      "actual": 384.8,
+      "predicted": 270.4,
+      "member": 0
+    },
+    {
+      "actual": 157.8,
+      "predicted": 111.2,
+      "member": 0
+    },
+    {
+      "actual": 39.6,
+      "predicted": 50.3,
+      "member": 0
+    },
+    {
+      "actual": 180.3,
+      "predicted": 199.4,
+      "member": 1
+    },
+    {
+      "actual": 178.0,
+      "predicted": 345.4,
+      "member": 1
+    },
+    {
+      "actual": 78.1,
+      "predicted": 238.6,
+      "member": 0
+    },
+    {
+      "actual": 105.8,
+      "predicted": 181.1,
+      "member": 1
+    },
+    {
+      "actual": 82.1,
+      "predicted": 498.4,
+      "member": 0
+    },
+    {
+      "actual": 941.3,
+      "predicted": 498.2,
+      "member": 0
+    },
+    {
+      "actual": 171.3,
+      "predicted": 159.3,
+      "member": 0
+    },
+    {
+      "actual": 512.2,
+      "predicted": 391.1,
+      "member": 1
+    },
+    {
+      "actual": 354.6,
+      "predicted": 346.0,
+      "member": 1
+    },
+    {
+      "actual": 536.1,
+      "predicted": 451.4,
+      "member": 1
+    },
+    {
+      "actual": 163.7,
+      "predicted": 193.0,
+      "member": 1
+    },
+    {
+      "actual": 478.7,
+      "predicted": 523.7,
+      "member": 0
+    },
+    {
+      "actual": 540.0,
+      "predicted": 345.1,
+      "member": 0
+    },
+    {
+      "actual": 147.1,
+      "predicted": 420.4,
+      "member": 1
+    },
+    {
+      "actual": 117.9,
+      "predicted": 136.9,
+      "member": 1
+    },
+    {
+      "actual": 100.5,
+      "predicted": 125.3,
+      "member": 0
+    },
+    {
+      "actual": 923.5,
+      "predicted": 548.1,
+      "member": 1
+    },
+    {
+      "actual": 15.9,
+      "predicted": 72.5,
+      "member": 0
+    },
+    {
+      "actual": 724.4,
+      "predicted": 616.4,
+      "member": 0
+    },
+    {
+      "actual": 341.6,
+      "predicted": 494.0,
+      "member": 0
+    },
+    {
+      "actual": 325.8,
+      "predicted": 192.4,
+      "member": 0
+    },
+    {
+      "actual": 320.4,
+      "predicted": 394.2,
+      "member": 1
+    },
+    {
+      "actual": 250.8,
+      "predicted": 477.7,
+      "member": 1
+    },
+    {
+      "actual": 598.9,
+      "predicted": 523.5,
+      "member": 1
+    },
+    {
+      "actual": 300.0,
+      "predicted": 331.1,
+      "member": 0
+    },
+    {
+      "actual": 618.8,
+      "predicted": 453.6,
+      "member": 1
+    },
+    {
+      "actual": 643.1,
+      "predicted": 379.0,
+      "member": 0
+    },
+    {
+      "actual": 629.2,
+      "predicted": 548.1,
+      "member": 1
+    },
+    {
+      "actual": 351.6,
+      "predicted": 405.6,
+      "member": 0
+    },
+    {
+      "actual": 383.9,
+      "predicted": 371.4,
+      "member": 0
+    },
+    {
+      "actual": 396.6,
+      "predicted": 508.4,
+      "member": 1
+    },
+    {
+      "actual": 920.9,
+      "predicted": 587.2,
+      "member": 1
+    },
+    {
+      "actual": 119.0,
+      "predicted": 91.2,
+      "member": 1
+    },
+    {
+      "actual": 244.8,
+      "predicted": 292.5,
+      "member": 0
+    },
+    {
+      "actual": 56.8,
+      "predicted": 80.7,
+      "member": 1
+    },
+    {
+      "actual": 224.7,
+      "predicted": 76.2,
+      "member": 0
+    },
+    {
+      "actual": 316.2,
+      "predicted": 470.7,
+      "member": 1
+    },
+    {
+      "actual": 192.4,
+      "predicted": 185.8,
+      "member": 0
+    },
+    {
+      "actual": 668.6,
+      "predicted": 546.4,
+      "member": 1
+    },
+    {
+      "actual": 147.1,
+      "predicted": 98.1,
+      "member": 0
+    },
+    {
+      "actual": 455.4,
+      "predicted": 551.0,
+      "member": 0
+    },
+    {
+      "actual": 138.6,
+      "predicted": 151.5,
+      "member": 1
+    },
+    {
+      "actual": 331.2,
+      "predicted": 482.2,
+      "member": 0
+    },
+    {
+      "actual": 229.9,
+      "predicted": 341.6,
+      "member": 0
+    },
+    {
+      "actual": 969.5,
+      "predicted": 541.3,
+      "member": 0
+    },
+    {
+      "actual": 215.7,
+      "predicted": 147.0,
+      "member": 0
+    },
+    {
+      "actual": 257.0,
+      "predicted": 501.1,
+      "member": 1
+    },
+    {
+      "actual": 366.9,
+      "predicted": 421.5,
+      "member": 1
+    },
+    {
+      "actual": 457.4,
+      "predicted": 489.7,
+      "member": 1
+    },
+    {
+      "actual": 759.3,
+      "predicted": 505.2,
+      "member": 0
+    },
+    {
+      "actual": 269.1,
+      "predicted": 275.9,
+      "member": 1
+    },
+    {
+      "actual": 126.9,
+      "predicted": 122.8,
+      "member": 0
+    },
+    {
+      "actual": 176.2,
+      "predicted": 170.8,
+      "member": 1
+    },
+    {
+      "actual": 546.5,
+      "predicted": 318.8,
+      "member": 1
+    },
+    {
+      "actual": 433.4,
+      "predicted": 485.7,
+      "member": 0
+    },
+    {
+      "actual": 118.5,
+      "predicted": 83.3,
+      "member": 0
+    },
+    {
+      "actual": 129.4,
+      "predicted": 207.0,
+      "member": 0
+    },
+    {
+      "actual": 382.2,
+      "predicted": 297.4,
+      "member": 0
+    },
+    {
+      "actual": 64.9,
+      "predicted": 208.1,
+      "member": 1
+    },
+    {
+      "actual": 210.1,
+      "predicted": 106.1,
+      "member": 1
+    },
+    {
+      "actual": 136.2,
+      "predicted": 80.3,
+      "member": 1
+    },
+    {
+      "actual": 565.9,
+      "predicted": 587.8,
+      "member": 0
+    },
+    {
+      "actual": 21.4,
+      "predicted": 119.2,
+      "member": 1
+    },
+    {
+      "actual": 277.2,
+      "predicted": 242.7,
+      "member": 0
+    },
+    {
+      "actual": 669.5,
+      "predicted": 420.6,
+      "member": 0
+    },
+    {
+      "actual": 102.8,
+      "predicted": 338.9,
+      "member": 1
+    },
+    {
+      "actual": 681.6,
+      "predicted": 507.6,
+      "member": 1
+    },
+    {
+      "actual": 254.9,
+      "predicted": 159.8,
+      "member": 0
+    },
+    {
+      "actual": 96.1,
+      "predicted": 279.8,
+      "member": 0
+    },
+    {
+      "actual": 37.2,
+      "predicted": 133.6,
+      "member": 0
+    },
+    {
+      "actual": 206.1,
+      "predicted": 289.3,
+      "member": 0
+    },
+    {
+      "actual": 805.4,
+      "predicted": 483.8,
+      "member": 1
+    },
+    {
+      "actual": 862.2,
+      "predicted": 555.1,
+      "member": 0
+    },
+    {
+      "actual": 804.9,
+      "predicted": 518.8,
+      "member": 0
+    },
+    {
+      "actual": 515.5,
+      "predicted": 490.7,
+      "member": 1
+    },
+    {
+      "actual": 405.8,
+      "predicted": 296.8,
+      "member": 0
+    },
+    {
+      "actual": 124.8,
+      "predicted": 132.4,
+      "member": 0
+    },
+    {
+      "actual": 168.6,
+      "predicted": 182.1,
+      "member": 0
+    },
+    {
+      "actual": 253.3,
+      "predicted": 157.3,
+      "member": 0
+    },
+    {
+      "actual": 250.6,
+      "predicted": 87.2,
+      "member": 0
+    },
+    {
+      "actual": 349.0,
+      "predicted": 539.9,
+      "member": 1
+    },
+    {
+      "actual": 49.4,
+      "predicted": 133.1,
+      "member": 1
+    },
+    {
+      "actual": 355.3,
+      "predicted": 350.0,
+      "member": 1
+    },
+    {
+      "actual": 154.7,
+      "predicted": 73.0,
+      "member": 1
+    },
+    {
+      "actual": 534.3,
+      "predicted": 342.9,
+      "member": 1
+    },
+    {
+      "actual": 266.3,
+      "predicted": 433.0,
+      "member": 1
+    },
+    {
+      "actual": 187.0,
+      "predicted": 170.3,
+      "member": 1
+    },
+    {
+      "actual": 332.4,
+      "predicted": 250.3,
+      "member": 1
+    },
+    {
+      "actual": 324.2,
+      "predicted": 374.5,
+      "member": 0
+    },
+    {
+      "actual": 222.8,
+      "predicted": 156.8,
+      "member": 0
+    },
+    {
+      "actual": 248.9,
+      "predicted": 200.4,
+      "member": 1
+    },
+    {
+      "actual": 320.5,
+      "predicted": 251.5,
+      "member": 1
+    },
+    {
+      "actual": 562.3,
+      "predicted": 310.5,
+      "member": 0
+    },
+    {
+      "actual": 47.9,
+      "predicted": 306.0,
+      "member": 0
+    },
+    {
+      "actual": 268.4,
+      "predicted": 209.9,
+      "member": 1
+    },
+    {
+      "actual": 321.2,
+      "predicted": 350.1,
+      "member": 1
+    },
+    {
+      "actual": 53.6,
+      "predicted": 97.7,
+      "member": 0
+    },
+    {
+      "actual": 94.6,
+      "predicted": 293.5,
+      "member": 1
+    },
+    {
+      "actual": 597.5,
+      "predicted": 370.7,
+      "member": 0
+    },
+    {
+      "actual": 40.5,
+      "predicted": 261.7,
+      "member": 0
+    },
+    {
+      "actual": 308.3,
+      "predicted": 339.3,
+      "member": 1
+    }
+  ]
+}
